@@ -1,0 +1,92 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Happy birthday!</title>
+<meta name="claude:search" content="A grand birthday wishes page with fireworks and floating balloons in a night sky. Open the gift, blow out candles, read the wishes and launch more fireworks.">
+<link href="https://fonts.googleapis.com/css2?family=Shrikhand&family=Nunito:wght@500;800&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:dark;box-sizing:border-box;padding:env(safe-area-inset-top,0) 0 env(safe-area-inset-bottom,0);background:#170a38}
+body{margin:0;color:#fff7e8;font:500 1.15rem/1.6 Nunito,system-ui,sans-serif;text-align:center;background:radial-gradient(circle at 50% 0,#5b2a9d,#170a38 70%);min-height:100vh;overflow-x:hidden}
+canvas{position:fixed;inset:0;width:100%;height:100%;pointer-events:none;z-index:3}
+main{position:relative;z-index:2;max-width:42rem;margin:auto;padding:3rem 1.25rem 5rem}
+h1{font:400 clamp(3.2rem,15vw,7rem)/1.05 Shrikhand,cursive;margin:0;color:#ffd23f;text-shadow:0 5px 0 #ff3d81,0 0 45px #ff3d81aa}
+button{font:800 1.05rem Nunito,sans-serif;border:0;border-radius:99px;padding:.85rem 1.5rem;margin:.35rem;cursor:pointer;background:#ffd23f;color:#170a38}
+body::before{content:"";position:fixed;inset:0;pointer-events:none;background:radial-gradient(circle at 12% 22%,#ffd23f55 0 18px,transparent 42px),radial-gradient(circle at 85% 15%,#ff3d8155 0 26px,transparent 58px),radial-gradient(circle at 20% 75%,#3ce0d044 0 30px,transparent 66px),radial-gradient(circle at 78% 68%,#ffd23f44 0 14px,transparent 34px)}
+.gift{background:none;animation:j 1.2s infinite}
+@keyframes j{0%,60%,100%{transform:none}70%{transform:rotate(-10deg) scale(1.08)}80%{transform:rotate(10deg) scale(1.08)}}
+#s{display:none}.open #s{display:block}.open .closed{display:none}
+.cake{width:18rem;max-width:100%;margin:2rem auto 1.5rem}
+.cake svg{display:block;width:100%;filter:drop-shadow(0 18px 14px #0008)}
+.candles{display:flex;justify-content:center;position:relative;z-index:1;margin-bottom:-4rem}
+.c{background:none;padding:0 .7rem;margin:0;display:flex;flex-direction:column;align-items:center}
+.c:nth-child(even){position:relative;top:-9px}
+.f{width:15px;height:30px;border-radius:50% 50% 50% 50%/70% 70% 30% 30%;background:radial-gradient(ellipse at 50% 80%,#5b8cff 0 10%,#fff 28%,#ffe27a 50%,#ff8a1e 75%,#ff4d0000);box-shadow:0 -6px 24px 8px #ffa53366;transform-origin:50% 100%;animation:fl .18s infinite alternate}
+.c:nth-child(odd) .f{animation-duration:.27s}
+@keyframes fl{to{transform:scale(.9,1.12) rotate(3deg)}}
+.w{position:relative;width:11px;height:52px;border-radius:4px;background:linear-gradient(90deg,#0006,#fff7 35%,#0000 60%,#0007),repeating-linear-gradient(35deg,#e8487f 0 6px,#fff3e6 6px 12px)}
+.w::before{content:"";position:absolute;bottom:100%;left:4px;width:2px;height:7px;background:#2b1a10}
+.f{margin-bottom:4px}.out .f{visibility:hidden;animation:none}
+.cake{position:relative}.cake svg{transition:transform .8s}
+.knife{position:absolute;left:calc(50% - 9px);top:-90px;width:18px;z-index:2;animation:cut 1.3s ease-in forwards;pointer-events:none}
+@keyframes cut{40%{transform:translateY(60px)}55%{transform:translateY(40px)}80%{transform:translateY(150px);opacity:1}100%{transform:translateY(150px);opacity:0}}
+.msg{font-size:1.3rem;min-height:6rem}
+.bl{position:fixed;bottom:-140px;width:56px;height:70px;border-radius:50%;opacity:.85;z-index:1;animation:up linear infinite}
+.bl::after{content:"";position:absolute;top:100%;left:50%;height:60px;border-left:1px solid #fff8}
+@keyframes up{to{transform:translateY(-130vh) rotate(8deg)}}
+h1{background:linear-gradient(90deg,#ffd23f,#ff7ab0,#3ce0d0,#ffd23f);background-size:300%;-webkit-background-clip:text;background-clip:text;color:transparent;text-shadow:none;filter:drop-shadow(0 4px 18px #ff3d8199);animation:sh 6s linear infinite}
+@keyframes sh{to{background-position:300%}}
+.msg{background:#ffffff1a;border:2px solid #ffd23f;border-radius:24px;padding:1.25rem;box-shadow:0 0 30px #ffd23f55}
+.cards{display:grid;grid-template-columns:repeat(auto-fit,minmax(10rem,1fr));gap:1rem;margin:1.5rem 0}
+.cards p{margin:0;background:#ffffff1f;border-radius:20px;padding:1rem}
+.cards b{display:block;color:#ffd23f}
+@media(prefers-reduced-motion:reduce){.bl,canvas{display:none}.gift,h1{animation:none}}
+:root,body{background-color:#2a0a2e}
+body{background:radial-gradient(ellipse at 50% 35%,#a8336b 0,#5a1650 40%,#2a0a2e 80%) fixed}
+.bl{width:62px;height:78px;border-radius:50% 50% 50% 50%/44% 44% 56% 56%;opacity:.95;filter:drop-shadow(8px 14px 8px #0007);box-shadow:inset -10px -12px 20px #0005,inset 6px 6px 14px #fff5!important}
+.bl::before{content:"";position:absolute;left:25px;top:76px;border:6px solid transparent;border-top:0;border-bottom:9px solid #ffd9a0}
+.bl::after{top:85px;left:31px;height:90px;width:14px;border:0;border-right:1.5px solid #fff9;border-radius:50%;margin-left:-14px}
+.bl{animation-name:up;translate:0}
+.bl:nth-of-type(even){scale:.75}
+.cards p,.msg{box-shadow:0 14px 28px #0007,inset 0 1px 0 #fff4}
+button:not(.c):not(.gift){box-shadow:0 6px 0 #a8760c,0 14px 22px #0007;transition:transform .15s}
+button:not(.c):not(.gift):active{transform:translateY(4px)}
+.gift svg{filter:drop-shadow(0 18px 16px #0009)}
+.open .cake,.open .msg,.open .cards p{animation:pop .8s cubic-bezier(.2,1.4,.4,1) backwards}
+.open .msg{animation-delay:.3s}.open .cards p{animation-delay:.6s}.open .cards p+p{animation-delay:.8s}.open .cards p+p+p{animation-delay:1s}
+@keyframes pop{from{opacity:0;transform:translateY(40px) scale(.7)}}
+@media(prefers-reduced-motion:reduce){.open .cake,.open .msg,.open .cards p{animation:none}}
+</style></head><body><canvas></canvas><main id="m">
+<h1>Happy birthday, Sir!</h1>
+<div class="closed"><p>A special surprise is waiting for you.</p><button class="gift" id="g" aria-label="Open the gift"><svg viewBox="0 0 200 200" width="200" height="200" aria-hidden="true"><defs><linearGradient id="bx"><stop stop-color="#8f0f3d"/><stop offset=".4" stop-color="#f0417a"/><stop offset="1" stop-color="#7a0a32"/></linearGradient><linearGradient id="rb"><stop stop-color="#a8760c"/><stop offset=".45" stop-color="#ffe89a"/><stop offset="1" stop-color="#b7820f"/></linearGradient></defs><ellipse cx="100" cy="186" rx="82" ry="10" fill="#0007"/><rect x="32" y="82" width="136" height="102" rx="6" fill="url(#bx)"/><rect x="32" y="82" width="136" height="14" fill="#0005"/><rect x="22" y="58" width="156" height="30" rx="6" fill="url(#bx)"/><rect x="86" y="58" width="28" height="126" fill="url(#rb)"/><path d="M100 58C70 8 30 22 46 46C58 62 85 60 100 58C115 60 142 62 154 46C170 22 130 8 100 58Z" fill="url(#rb)" stroke="#8a5f08" stroke-width="2"/><ellipse cx="100" cy="55" rx="13" ry="10" fill="url(#rb)" stroke="#8a5f08"/></svg></button><p>Tap the gift to open it</p></div>
+<div id="s">
+<div class="cake"><div class="candles"></div><svg viewBox="0 0 300 210" aria-hidden="true"><defs>
+<linearGradient id="sp"><stop stop-color="#4a2113"/><stop offset=".3" stop-color="#a9603a"/><stop offset=".7" stop-color="#7a3d22"/><stop offset="1" stop-color="#341509"/></linearGradient>
+<radialGradient id="ga" cx=".4" cy=".35"><stop stop-color="#8a4a2a"/><stop offset="1" stop-color="#3d190c"/></radialGradient>
+<radialGradient id="cr" cx=".35" cy=".3"><stop stop-color="#fffdf6"/><stop offset="1" stop-color="#e5cfa8"/></radialGradient>
+<radialGradient id="st" cx=".35" cy=".3"><stop stop-color="#ff8a80"/><stop offset=".5" stop-color="#d81f2a"/><stop offset="1" stop-color="#7d0a14"/></radialGradient></defs>
+<ellipse cx="150" cy="170" rx="148" ry="38" fill="#c9cede"/><ellipse cx="150" cy="165" rx="142" ry="34" fill="#f4f5fa"/>
+<path d="M25 55V155A125 30 0 0 0 275 155V55Z" fill="url(#sp)"/>
+<path d="M25 105A125 30 0 0 0 275 105" fill="none" stroke="#f3dfb8" stroke-width="9"/>
+<circle cx="30" cy="160" r="10" fill="url(#cr)"/><circle cx="47" cy="169" r="10" fill="url(#cr)"/><circle cx="64" cy="174" r="10" fill="url(#cr)"/><circle cx="81" cy="177" r="10" fill="url(#cr)"/><circle cx="98" cy="179" r="10" fill="url(#cr)"/><circle cx="115" cy="181" r="10" fill="url(#cr)"/><circle cx="132" cy="182" r="10" fill="url(#cr)"/><circle cx="149" cy="182" r="10" fill="url(#cr)"/><circle cx="166" cy="182" r="10" fill="url(#cr)"/><circle cx="183" cy="181" r="10" fill="url(#cr)"/><circle cx="200" cy="179" r="10" fill="url(#cr)"/><circle cx="217" cy="177" r="10" fill="url(#cr)"/><circle cx="234" cy="174" r="10" fill="url(#cr)"/><circle cx="251" cy="170" r="10" fill="url(#cr)"/><circle cx="268" cy="162" r="10" fill="url(#cr)"/><ellipse cx="150" cy="55" rx="125" ry="30" fill="url(#ga)"/><path d="M36 61v22" stroke="#4a2113" stroke-width="13" stroke-linecap="round"/><path d="M58 69v38" stroke="#4a2113" stroke-width="11" stroke-linecap="round"/><path d="M80 74v18" stroke="#4a2113" stroke-width="14" stroke-linecap="round"/><path d="M103 77v44" stroke="#4a2113" stroke-width="12" stroke-linecap="round"/><path d="M128 79v24" stroke="#4a2113" stroke-width="15" stroke-linecap="round"/><path d="M152 79v36" stroke="#4a2113" stroke-width="11" stroke-linecap="round"/><path d="M176 78v20" stroke="#4a2113" stroke-width="14" stroke-linecap="round"/><path d="M200 76v46" stroke="#4a2113" stroke-width="12" stroke-linecap="round"/><path d="M224 73v26" stroke="#4a2113" stroke-width="14" stroke-linecap="round"/><path d="M246 68v38" stroke="#4a2113" stroke-width="11" stroke-linecap="round"/><path d="M264 61v18" stroke="#4a2113" stroke-width="12" stroke-linecap="round"/>
+<path d="M55 48Q110 28 190 34" fill="none" stroke="#fff" stroke-opacity=".25" stroke-width="5" stroke-linecap="round"/><g transform="translate(48 55)"><path d="M-11-4C-11-15 11-15 11-4C10 5 3 13 0 14C-3 13-10 5-11-4Z" fill="url(#st)"/><path d="M-8-11L0-7L8-11L2-13L0-18L-2-13Z" fill="#3f8f3a"/></g><g transform="translate(90 70)"><path d="M-11-4C-11-15 11-15 11-4C10 5 3 13 0 14C-3 13-10 5-11-4Z" fill="url(#st)"/><path d="M-8-11L0-7L8-11L2-13L0-18L-2-13Z" fill="#3f8f3a"/></g><g transform="translate(150 76)"><path d="M-11-4C-11-15 11-15 11-4C10 5 3 13 0 14C-3 13-10 5-11-4Z" fill="url(#st)"/><path d="M-8-11L0-7L8-11L2-13L0-18L-2-13Z" fill="#3f8f3a"/></g><g transform="translate(210 70)"><path d="M-11-4C-11-15 11-15 11-4C10 5 3 13 0 14C-3 13-10 5-11-4Z" fill="url(#st)"/><path d="M-8-11L0-7L8-11L2-13L0-18L-2-13Z" fill="#3f8f3a"/></g><g transform="translate(252 55)"><path d="M-11-4C-11-15 11-15 11-4C10 5 3 13 0 14C-3 13-10 5-11-4Z" fill="url(#st)"/><path d="M-8-11L0-7L8-11L2-13L0-18L-2-13Z" fill="#3f8f3a"/></g></svg></div>
+<p>Make a wish and tap the candles.</p>
+<p class="msg" id="msg" aria-live="polite"></p>
+<div class="cards"><p><b>🌟 Success</b>Har goal poora ho.</p><p><b>💪 Health</b>Hamesha fit rahein.</p><p><b>😊 Happiness</b>Har din muskurahat ho.</p></div><button id="cut">Cut the cake 🔪</button><button id="boom">More fireworks</button>
+</div></main>
+<script>
+const $=id=>document.getElementById(id),cv=document.querySelector('canvas'),x=cv.getContext('2d'),C=['#ffd23f','#ff3d81','#3ce0d0','#a98bff','#fff'];let P=[],run=0;
+function fit(){cv.width=innerWidth;cv.height=innerHeight}fit();onresize=fit;
+function burst(a=Math.random()*cv.width,b=Math.random()*cv.height*.6){const c=C[Math.random()*5|0];for(let i=0;i<70;i++){const g=Math.random()*6.28,v=Math.random()*5+1;P.push({x:a,y:b,u:Math.cos(g)*v,v:Math.sin(g)*v,l:80,c})}if(!run)tick()}
+function tick(){x.clearRect(0,0,cv.width,cv.height);P=P.filter(p=>p.l-->0);for(const p of P){p.x+=p.u;p.y+=p.v;p.v+=.05;p.u*=.98;x.globalAlpha=p.l/80;x.fillStyle=p.c;x.beginPath();x.arc(p.x,p.y,3,0,7);x.fill()}run=P.length?requestAnimationFrame(tick):0}
+function show(n=6){for(let i=0;i<n;i++)setTimeout(burst,i*300)}
+for(let i=0;i<12;i++){const d=document.createElement('i');d.className='bl';d.style.cssText=`left:${i*8.3}%;background:radial-gradient(circle at 32% 26%,#fff 0 4%,${C[i%4]} 32%,${C[i%4]} 55%,#000a 135%),${C[i%4]};box-shadow:0 8px 18px #0006;animation-duration:${9+Math.random()*8}s;animation-delay:${Math.random()*6}s`;document.body.append(d)}
+const box=document.querySelector('.candles');
+for(let i=1;i<=5;i++){const b=document.createElement('button');b.className='c';b.setAttribute('aria-label','Blow out candle '+i);b.innerHTML='<span class="f"></span><span class="w"></span>';b.onclick=()=>{b.classList.add('out');if(document.querySelectorAll('.out').length===5)show(10)};box.append(b)}
+function type(t){let i=0;const e=$('msg');(function n(){e.textContent=t.slice(0,++i);if(i<t.length)setTimeout(n,35)})()}
+$('g').onclick=()=>{$('m').classList.add('open');show();type('Sir, wishing you great health, happiness and success. Thank you for inspiring us. May this be your best year yet!')};
+$('boom').onclick=()=>show();
+$('cut').onclick=()=>{const k=$('cut');k.disabled=true;const c=document.querySelector('.cake'),a=c.querySelector('svg');
+c.insertAdjacentHTML('beforeend','<svg class="knife" viewBox="0 0 18 130"><rect x="4" width="10" height="45" rx="5" fill="#3b2418"/><path d="M3 45H15V105Q14 122 3 130Z" fill="#dfe4ee" stroke="#8d95a5"/></svg>');
+const n=c.lastElementChild;n.style.filter='none';
+setTimeout(()=>{const b=a.cloneNode(true);b.style.cssText='position:absolute;left:0;top:0;clip-path:inset(-20% -10% -20% 50%)';a.style.clipPath='inset(-20% 50% -20% -10%)';c.insertBefore(b,n);box.style.visibility='hidden';b.getBoundingClientRect();a.style.transform='translateX(-16px)';b.style.transform='translateX(16px)';k.textContent='Cake cut ho gaya 🎉';n.remove();show(8)},1300)};
+show(3);
+</script></body></html>
